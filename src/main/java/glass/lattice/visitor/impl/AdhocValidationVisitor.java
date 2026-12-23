@@ -57,6 +57,7 @@ public class AdhocValidationVisitor extends AbstractVisitor implements IVisitor{
 	}
 	
 	private void initBlackList() {
+		System.out.println("--> TODO: This initialization requires the file `methods.txt`");
 		// Reads a file containing the methods that we don't want to be considered ad-hoc
 		// The file should contain one method signature per line.
 		try {

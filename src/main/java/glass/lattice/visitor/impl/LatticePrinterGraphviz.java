@@ -1,6 +1,5 @@
 package glass.lattice.visitor.impl;
 
-import glass.ast.IMethod;
 import glass.ast.IType;
 import glass.lattice.model.ILatticeNode;
 import glass.lattice.model.impl.Attribute;
@@ -20,7 +19,6 @@ import static guru.nidi.graphviz.attribute.Records.*;
 import static guru.nidi.graphviz.attribute.Attributes.attr;
 import static guru.nidi.graphviz.model.Factory.*;
 
-import guru.nidi.graphviz.attribute.Attributes;
 import guru.nidi.graphviz.model.MutableGraph;
 import guru.nidi.graphviz.model.MutableNode;
 
@@ -30,7 +28,6 @@ import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashMap;
-import java.util.HashSet;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
