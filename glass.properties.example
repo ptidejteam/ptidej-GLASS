@@ -1,0 +1,19 @@
+# Copy this file to glass.properties and replace the paths with your own.
+# glass.properties is ignored by Git, so your paths stay on your computer.
+#
+# Give folders with compiled .class files. You only need the projects that you run.
+
+test=/path/to/TestForGLASS/bin
+padl=/path/to/ptidej-Ptidej/PADL/target/classes/
+padl.source=/path/to/ptidej-Ptidej/PADL/src/
+freemind.0.7.1=/path/to/FreeMind0.7.1/src/
+jhotdraw.5.1=/path/to/JHotDraw-v5.1/bin
+jhotdraw.5.2=/path/to/JHotDraw5.2/
+jhotdraw.5.3=/path/to/JHotDraw_5_3/JHotDraw/
+jhotdraw.5.4b1=/path/to/JHotDraw54b1
+jhotdraw.5.4b2=/path/to/jhotdraw54b2
+jhotdraw.6.0b1=/path/to/jhotdraw60b1
+jhotdraw.7.5.1=/path/to/jhotdraw7
+jreversepro=/path/to/JreversePro
+lucene.1.4=/path/to/Lucene1.4/bin
+javawebmail.0.7=/path/to/javawebmail-0.7/bin

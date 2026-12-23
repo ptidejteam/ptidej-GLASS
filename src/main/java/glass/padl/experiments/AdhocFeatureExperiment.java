@@ -1,47 +1,30 @@
-package glass.padl;
+package glass.padl.experiments;
 
-import java.io.BufferedOutputStream;
-import java.io.FileNotFoundException;
-import java.io.FileOutputStream;
 import java.io.IOException;
-import java.io.ObjectOutputStream;
-import java.io.PrintStream;
-import java.nio.file.Paths;
-import java.util.ArrayList;
-import java.util.Collection;
 import java.util.Map;
-import java.util.Set;
 
-import glass.ast.IMethod;
 import glass.ast.IProject;
-import glass.ast.IType;
 import glass.lattice.builder.ILatticeBuilder;
 import glass.lattice.builder.LatticeBuilder;
 import glass.lattice.metrics.IMetricCalculator;
 import glass.lattice.metrics.impl.ProximityMetric;
-import glass.lattice.metrics.impl.RatioMetric;
 import glass.lattice.model.ILattice;
 import glass.lattice.model.ILatticeNode;
 import glass.lattice.model.IRelation;
 import glass.lattice.model.IRelationBuilder;
 import glass.lattice.model.impl.ExtendedRIRBuilder;
-import glass.lattice.model.impl.ReverseInheritanceRelationBuilder;
-import glass.lattice.model.impl.UsualRelationBuilder;
 import glass.lattice.visitor.impl.AdhocFeatureDetectorVisitor;
 import glass.lattice.visitor.impl.AdhocValidationVisitor;
 import glass.lattice.visitor.impl.ComplexPurgeExtentsVisitor;
 import glass.lattice.visitor.impl.ConceptCounter;
-import glass.lattice.visitor.impl.FeatureDetectorVisitor;
 import glass.lattice.visitor.impl.InheritanceBuilderVisitor;
-import glass.lattice.visitor.impl.LatticePrettyPrinter;
 import glass.lattice.visitor.impl.LatticePrinterGraphviz;
-import glass.lattice.visitor.impl.PrintCandidatesVisitor;
 import glass.padl.ast.PADLProject;
 import glass.lattice.visitor.IVisitor;
 
-public class Main 
+public class AdhocFeatureExperiment 
 {
-    public static void main( String[] args )
+    public static void main( String[] args ) throws IOException
     {
     	/*
     	try {
@@ -53,22 +36,8 @@ public class Main
 		}
 		*/
     	
-        String filePath_test = "/home/luca/coding/java/eclipse-workspace/TestForGLASS/bin";
-    	String filePath_padl = "/home/luca/coding/java/ptidej/ptidej-Ptidej/PADL/target/classes/";
-    	String filePath_freemind = "/home/luca/coding/java/glass/featurediscovery/qualitativeEvaluation/data/input projects/FreeMind0.7.1/src/";
-    	String filePath_JHotDraw = "/home/luca/coding/java/glass/featurediscovery/qualitativeEvaluation/data/input projects/JHotDraw5.2/";
-    	String filePath_JReversePro = "/home/luca/coding/java/glass/featurediscovery/qualitativeEvaluation/data/input projects/JreversePro";
-    	String filePath_Lucene = "/home/luca/coding/java/glass/featurediscovery/qualitativeEvaluation/data/input projects/Lucene1.4/bin";
-    	String filePath_JavaWebMail = "/home/luca/coding/java/glass/featurediscovery/qualitativeEvaluation/data/input projects/javawebmail-0.7/bin";
-    	String filePath_JHD_5_1 = "/home/luca/coding/java/glass/JHotDraw-v5.1/bin";
-    	String filePath_JHD_7_5_1 = "/home/luca/coding/java/glass/jhotdraw7";
-    	String filePath_JHD_5_3 = "/home/luca/coding/java/glass/JHotDraw_5_3/JHotDraw/";
-    	String filePath_JHD_5_4b1 = "/home/luca/coding/java/glass/JHotDraw54b1";
-    	String filePath_JHD_5_4b2 = "/home/luca/coding/java/glass/jhotdraw54b2";
-    	String filePath_JHD_6_0b1 = "/home/luca/coding/java/glass/jhotdraw60b1";
-    	String testJava = "/home/luca/coding/java/ptidej/ptidej-Ptidej/PADL/src/";
     	String projectName = "";
-        IProject project = new PADLProject(filePath_padl);
+        IProject project = new PADLProject(ProjectPaths.get("padl"));
         
         /*5.3
         IRelationBuilder relationBuilder = new UsualRelationBuilder();

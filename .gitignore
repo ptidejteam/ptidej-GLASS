@@ -80,3 +80,6 @@ Temp/
 **/output.txt
 *.classpath-app.tmp
 **/*.svg
+
+# Local paths (see glass.properties.example)
+/glass.properties

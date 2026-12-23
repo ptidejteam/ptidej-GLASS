@@ -3,6 +3,7 @@ package glass.padl.ast;
 import java.util.Iterator;
 
 import glass.ast.IMethod;
+import padl.kernel.Cardinality;
 import padl.kernel.IEntity;
 import padl.kernel.IParameter;
 import padl.kernel.exception.ModelDeclarationException;
@@ -53,9 +54,9 @@ public class PADLMethod implements IMethod{
 	private String getParameterStrings(padl.kernel.IParameter parameter) {
 		final StringBuffer buffer = new StringBuffer();
 		buffer.append(parameter.getTypeName());
-		if (parameter.getCardinality() == 2) {
+		if (parameter.getCardinality() == Cardinality.Many) {
 			try {
-				int dimension = parameter.getCardinality();
+				int dimension = parameter.getCardinality().getValue();
 				for (int i = 1; i < dimension; i++) {
 					buffer.append("[]");
 				}
