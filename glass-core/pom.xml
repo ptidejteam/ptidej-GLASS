@@ -1,0 +1,40 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+
+	<parent>
+		<groupId>net.ptidej.glass</groupId>
+		<artifactId>glass-parent</artifactId>
+		<version>0.5.0</version>
+	</parent>
+	<artifactId>glass-core</artifactId>
+
+  <packaging>jar</packaging>
+
+  <name>GLASS</name>
+  <url>http://maven.apache.org</url>
+
+  <properties>
+    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+  </properties>
+
+  <dependencies>
+	<dependency>
+		<groupId>junit</groupId>
+		<artifactId>junit</artifactId>
+		<version>4.13.2</version>
+		<scope>test</scope>
+	</dependency>
+    <dependency>
+		<groupId>fr.inria.gforge.spoon</groupId>
+    	<artifactId>spoon-core</artifactId>
+    	<!-- See rendered release value at http://spoon.gforge.inria.fr/ -->
+    	<version>11.2.0</version>
+	</dependency>
+	  <dependency>
+		  <groupId>guru.nidi</groupId>
+		  <artifactId>graphviz-java</artifactId>
+		  <version>0.18.1</version>
+	  </dependency>
+  </dependencies>
+</project>
