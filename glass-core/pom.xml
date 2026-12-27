@@ -2,11 +2,14 @@
   xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
 
-  <groupId>net.ptidej.glass</groupId>
-  <artifactId>glass-core</artifactId>
-  <version>0.5.0</version>
-  <packaging>jar</packaging>
+	<parent>
+		<groupId>net.ptidej.glass</groupId>
+		<artifactId>glass-parent</artifactId>
+		<version>0.5.0</version>
+	</parent>
+	<artifactId>glass-core</artifactId>
 
+  <packaging>jar</packaging>
 
   <name>GLASS</name>
   <url>http://maven.apache.org</url>
