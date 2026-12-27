@@ -4,7 +4,7 @@
   
   <groupId>net.ptidej.glass</groupId>
   <artifactId>glass-padl</artifactId>
-  <version>0.4</version>
+  <version>0.5.0</version>
   <name>GLASS PADL Model Extractor</name>
   <url>http://maven.apache.org</url>
   
@@ -18,7 +18,7 @@
     <dependency>
       <groupId>net.ptidej.glass</groupId>
       <artifactId>glass-core</artifactId>
-      <version>0.4</version>
+      <version>0.5.0</version>
     </dependency>
     
     <!-- 
